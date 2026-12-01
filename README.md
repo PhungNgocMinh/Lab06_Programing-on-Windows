@@ -2,6 +2,8 @@
 
 A WinForms (C#) desktop application for managing a product inventory, built as a lab project for the Windows Programming course. This repository covers the topic: **Data Binding & Advanced DataGridView**.
 
+<img width="1260" height="700" alt="image" src="https://github.com/user-attachments/assets/8dcaaa1f-0b4d-4a9b-a8ca-21186bd0aa31" />
+
 ## Overview
 
 ProductManager lets users manage a list of products stored in memory. Beyond the basic CRUD features, this project focuses on how data binding works in WinForms and on getting the most out of `DataGridView`: clean formatting, strict selection behavior, and click-to-sort columns.
@@ -37,7 +39,7 @@ ProductManager lets users manage a list of products stored in memory. Beyond the
 |------|---------|
 | Language | C# |
 | Framework | .NET (Windows Forms) |
-| IDE | Visual Studio |
+| IDE | Visual Studio, Jetbrains Rider |
 | Storage | In-memory (no database) |
 
 ## Getting Started
@@ -69,17 +71,24 @@ ProductManager/
 ├── Program.cs
 └── ProductManager.csproj
 ```
+## Task Assignment
 
-## Screenshots
+| No. | Task |
+| --- | --- |
+| 1 | Create the `Product` class with properties: `MaSP`, `TenSP`, `LoaiSP`, `DonGia`, `SoLuong`, `NgayNhap`, `ConKinhDoanh`, `DuongDanAnh` |
+| 2 | Manage the in-memory product list with `List`, `BindingList` or `BindingSource`; manage the GitHub repository (merge source code, testing) |
+| 3 | Initialize at least 3 sample products when the form opens |
+| 4 | Implement the basic operations: Add, Edit, Delete, Search and Refresh |
+| 5 | Research report: Data Binding in C# WinForms. Compare `List<T>`, `BindingList<T>` and `BindingSource`, and explain why the UI redraws when the underlying data changes |
+| 6 | Configure `DataGridView`: `ReadOnly`, `FullRowSelect`, `MultiSelect = false` |
+| 7 | Column formatting: show `DonGia` as currency with thousand separators (VNĐ), show `NgayNhap` as `dd/MM/yyyy` |
+| 8 | Click-to-sort on column headers (`DonGia`, `SoLuong`) |
 
-(None yet)
+### Workload per member
 
-## Authors
-
-(None yet)
-
-## Course Information
-
-- **Course**: Programing on Windows
-- **Instructor**: (None yet)
-- **Academic year**: 2026-2027
+| Member | Tasks |
+| --- | --- |
+| [@me](https://github.com/PhungNgocMinh) | 2, 8 |
+| [@AcesReturn](https://github.com/AcesReturn) | 1, 7 |
+| [@dangtanphat](https://github.com/dangtanphat2007-cloud) | 3, 6 |
+| N.M.H | 4, 5 |
